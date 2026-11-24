@@ -1,3 +1,20 @@
+
+
+
+
+
+
+
+
+
+:focus-visible {
+  outline: solid black 1px;
+}
+
+
+
+
+
 @media (min-width: 40em) {
   /* TODO */
 }
@@ -31,3 +48,6 @@
 @media (forced-colors: active) {
   /* TODO */
 }
+
+
+
