@@ -174,7 +174,66 @@ thead th {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --bg-body: #ffffff;
+    --bg-surface: #ffffff;
+    --color-primary: #000000;
+    --header-text: #ffffff;
+    --link: #0b4a24;
+    --link-hover-text: #ffffff;
+    --text-main: #000000;
+    --text-muted: #1a1a1a;
+    --border-color: #000000;
+    --table-header-bg: #e6e6e6;
+    --card-shadow: none;
+  }
+
+  .site-header,
+  footer {
+    background-image: none;
+  }
+
+  .card,
+  table,
+  th,
+  td {
+    border: 2px solid var(--border-color);
+  }
+
+  nav a {
+    border: 2px solid var(--header-text);
+  }
+
+  a {
+    text-decoration: underline;
+  }
+
+  :focus-visible {
+    outline-width: 3px;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg-body: #000000;
+    --bg-surface: #0a0a0a;
+    --color-primary: #000000;
+    --header-text: #ffffff;
+    --link: #8cff99;
+    --link-hover-text: #000000;
+    --text-main: #ffffff;
+    --text-muted: #e6e6e6;
+    --border-color: #ffffff;
+    --table-header-bg: #1f1f1f;
+  }
+
+  .site-header {
+    border-bottom: 2px solid var(--border-color);
+  }
+
+  footer {
+    border-top: 2px solid var(--border-color);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
