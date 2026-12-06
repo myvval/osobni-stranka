@@ -1,7 +1,18 @@
-
-
-
-
+:root {
+  color-scheme: light dark;
+  --bg-body: #f3f6f4;
+  --bg-surface: rgba(255, 255, 255, 0.88);
+  --color-primary: #1f3a2b;
+  --header-text: #ffffff;
+  --link: #145a32;
+  --link-hover-text: #ffffff;
+  --text-main: #1a201c;
+  --text-muted: #455249;
+  --border-color: #6b7d72;
+  --table-header-bg: #e3ece6;
+  --card-shadow: 0px 6px 12px rgba(0, 0, 0, 0.1);
+  --header-gradient: linear-gradient(to bottom, #1f3a2b, #2c503c);
+}
 
 html {
   font-size: 100%;
@@ -10,6 +21,8 @@ html {
 body {
   font-size: 1rem;
   line-height: 1.5;
+  background-color: var(--bg-body);
+  color: var(--text-main);
 }
 
 .skip-link {
@@ -18,6 +31,8 @@ body {
   left: 0;
   transform: translateY(-100%);
   padding: 0.75rem 1rem;
+  background-color: var(--link);
+  color: var(--link-hover-text);
   z-index: 1000;
 }
 
@@ -26,12 +41,49 @@ body {
 }
 
 :focus-visible {
-  outline: solid black 2px;
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
 }
 
+.site-header,
+footer {
+  background-color: var(--color-primary);
+  background-image: var(--header-gradient);
+  color: var(--header-text);
+}
 
+.site-header a,
+footer a {
+  color: var(--header-text);
+}
 
+.site-header :focus-visible,
+footer :focus-visible {
+  outline-color: var(--header-text);
+}
 
+a {
+  color: var(--link);
+}
+
+.card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--card-shadow);
+}
+
+table {
+  background-color: var(--bg-surface);
+  border-color: var(--border-color);
+}
+
+caption {
+  color: var(--text-muted);
+}
+
+thead th {
+  background-color: var(--table-header-bg);
+}
 
 @media (min-width: 40em) {
   /* TODO */
@@ -47,7 +99,18 @@ body {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --bg-body: #141a16;
+    --bg-surface: rgba(29, 36, 32, 0.88);
+    --color-primary: #1f2e25;
+    --header-text: #e2ede5;
+    --link: #81c784;
+    --link-hover-text: #141a16;
+    --text-main: #e2ede5;
+    --text-muted: #a9b8ad;
+    --border-color: #6a7d72;
+    --table-header-bg: #26332c;
+    --card-shadow: 0px 6px 16px rgba(0, 0, 0, 0.45);
+    --header-gradient: linear-gradient(to bottom, #173827, var(--bg-body));
   }
 }
 
@@ -66,6 +129,3 @@ body {
 @media (forced-colors: active) {
   /* TODO */
 }
-
-
-
