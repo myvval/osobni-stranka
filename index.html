@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Jakub Suchánsky – osobní stránka</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Přejít na obsah</a>
+
+  <header class="site-header">
+    <h1>Jakub Suchánsky</h1>
+    <p>Jsem student IT zaměřený na vývoj softwaru v Javě, správu Linuxu a stavbu praktických projektů na složitém backendu.</p>
+    <nav aria-label="Hlavní navigace">
+      <ul>
+        <li><a href="#o-mne">O mně</a></li>
+        <li><a href="#projekty">Projekty a zájmy</a></li>
+        <li><a href="#dovednosti">Dovednosti</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="obsah">
+
+    <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
+      <h2 id="o-mne-nadpis">O mně</h2>
+      <p>
+        Jsem Jakub, student informačních technologií v Praze. Zaměřuji se hlavně na vývoj softwaru v Javě, Pythonu,
+        práci s databázemi a Linuxem.
+      </p>
+
+    </section>
+
+    <section id="projekty" aria-labelledby="projekty-nadpis">
+      <h2 id="projekty-nadpis">Projekty a zájmy</h2>
+      <article class="card">
+        <img src="img/roomsense.jpg" alt="Prototyp systému RoomSense s Arduinem Uno, RFID čtečkou, displejem Raspberry Pi a notebookem na stole" width="1024" height="571" loading="lazy">
+        <h3>RoomSense – Rezervační a docházkový systém</h3>
+        <p>IoT prototyp pro evidenci docházky a rezervaci učeben pomocí RFID karet. Backend v Java Spring Boot a databáze PostgreSQL řeší rezervace v reálném čase, zatímco hardwarovou část tvoří Arduino a Raspberry Pi.</p>
+      </article>
+      <article class="card">
+        <img src="img/plavani.jpg" alt="Plavec s brýlemi a plaveckou čepicí plavající kraul v krytém bazénu" width="1024" height="571" loading="lazy">
+        <h3>Plavání</h3>
+        <p>Aktivní relax a skvělý způsob, jak vypnout hlavu po hodinách u kódu. Plavání mě baví kvůli budování vytrvalosti, disciplíně a celkovému protažení těla.</p>
+      </article>
+      <article class="card">
+        <img src="img/posilovna.jpg" alt="Silový trénink v posilovně s velkou nakládací činkou při mrtvém tahu" width="1024" height="571" loading="lazy">
+        <h3>Silový trénink</h3>
+        <p>Pravidelný trénink v posilovně je pro mě základním nástrojem pro udržení fyzické i psychické kondice. Učí mě trpělivosti, překonávání překážek a pomáhá mi kompenzovat čas strávený u počítače.</p>
+      </article>
+    </section>
+
+    <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
+      <h2 id="dovednosti-nadpis">Dovednosti</h2>
+      <table>
+        <caption>Přehled mých technických dovedností a aktuální úrovně</caption>
+        <thead>
+          <tr>
+            <th scope="col">Dovednost</th>
+            <th scope="col">Úroveň</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Python</th>
+            <td>Pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Java (Spring Boot, JUnit)</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">PostgreSQL, MySQL</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Linux, Docker</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Git</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+
+
+
+
+    <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
+      <h2 id="kontakt-nadpis">Kontakt</h2>
+      <address>
+        <p>E-mail: <a href="mailto:jakubsuchansky@seznam.cz">jakubsuchansky@seznam.cz</a></p>
+      </address>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>©2026, Jakub Suchánsky</p>
+  </footer>
+</body>
+</html>
