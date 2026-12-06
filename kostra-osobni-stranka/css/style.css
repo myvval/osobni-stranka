@@ -290,5 +290,38 @@ thead th {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card,
+  table,
+  th,
+  td {
+    border: 1px solid CanvasText;
+    box-shadow: none;
+  }
+
+  .site-header {
+    border-bottom: 1px solid CanvasText;
+  }
+
+  footer {
+    border-top: 1px solid CanvasText;
+  }
+
+  nav a,
+  button,
+  .skip-link {
+    border: 1px solid ButtonBorder;
+  }
+
+  a,
+  .site-header a,
+  footer a {
+    color: LinkText;
+  }
+
+  :focus-visible,
+  .site-header :focus-visible,
+  footer :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
 }
