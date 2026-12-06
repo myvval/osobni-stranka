@@ -2,6 +2,7 @@
   color-scheme: light dark;
   --bg-body: #f3f6f4;
   --bg-surface: rgba(255, 255, 255, 0.88);
+  --bg-surface-solid: #ffffff;
   --color-primary: #1f3a2b;
   --header-text: #ffffff;
   --link: #145a32;
@@ -106,6 +107,7 @@ main {
 .card {
   padding: 1rem;
   background-color: var(--bg-surface);
+  backdrop-filter: blur(6px);
   border: 1px solid var(--border-color);
   box-shadow: var(--card-shadow);
 }
@@ -160,6 +162,7 @@ thead th {
   :root {
     --bg-body: #141a16;
     --bg-surface: rgba(29, 36, 32, 0.88);
+    --bg-surface-solid: #1d2420;
     --color-primary: #1f2e25;
     --header-text: #e2ede5;
     --link: #81c784;
@@ -217,6 +220,7 @@ thead th {
   :root {
     --bg-body: #000000;
     --bg-surface: #0a0a0a;
+    --bg-surface-solid: #0a0a0a;
     --color-primary: #000000;
     --header-text: #ffffff;
     --link: #8cff99;
@@ -241,7 +245,11 @@ thead th {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card,
+  table {
+    background-color: var(--bg-surface-solid);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
