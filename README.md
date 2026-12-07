@@ -4,7 +4,8 @@ Přístupná osobní webová stránka vytvořená podle standardu WCAG 2.2 (úro
 
 ## Nasazená verze
 
-- GitHub Pages: *TODO (doplní se v Kroku 7 po nasazení)*
+- GitHub Pages: [https://myvval.github.io/osobni-stranka/](https://myvval.github.io/osobni-stranka/)
+- Zpráva o přístupnosti: [ACCESSIBILITY.md](ACCESSIBILITY.md)
 
 ## Media rules
 
