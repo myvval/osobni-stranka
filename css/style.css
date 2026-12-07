@@ -49,6 +49,7 @@ img {
   z-index: 1000;
 }
 
+.skip-link:focus,
 .skip-link:focus-visible {
   transform: translateY(0);
 }
@@ -144,15 +145,30 @@ table {
   width: 100%;
   border-collapse: collapse;
   background-color: var(--bg-surface);
-  border-color: var(--border-color);
+  border: 1px solid var(--border-color);
 }
 
 caption {
+  text-align: left;
+  margin-bottom: 0.5rem;
   color: var(--text-muted);
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border-color);
+  text-align: left;
 }
 
 thead th {
   background-color: var(--table-header-bg);
+}
+
+address a {
+  display: inline-block;
+  padding: 0.25rem 0;
+  min-height: 24px;
 }
 
 @media (min-width: 40em) {
